@@ -120,6 +120,23 @@
   color: var(--text);
 }
 
+.columns-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .columns-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-error {
+  color: #d33;
+  font-size: 14px;
+}
+
 .panel {
   border: 1px solid var(--border);
   border-radius: 8px;
